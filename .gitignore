@@ -1,0 +1,15 @@
+#Virtual environments
+.venv/
+.venv-old/
+venv/
+env/
+
+#Python cache files
+__pycache__/
+*.pyc
+
+#Jupyter checkpoints
+.ipynb_checkpoints/
+
+#macOS system files
+.DS_Store
